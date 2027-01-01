@@ -22,3 +22,5 @@ footer{margin-top:48px;border-top:1px solid var(--linha);padding-top:16px;color:
 @media (max-width:480px){h1{font-size:26px}body{font-size:16px}}
 .tel{white-space:nowrap}
 .ilustra{display:block;width:100%;height:auto;border-radius:16px;margin:4px 0 22px;background:var(--linha)}
+.presente{margin:0 0 28px;padding:18px 20px 16px;border:1px solid var(--dourado-logo);border-radius:16px;background:#fff8ec}
+.presente h2{margin:0 0 8px}
